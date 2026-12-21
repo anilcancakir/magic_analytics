@@ -86,4 +86,4 @@ Red, green, refactor for every feature, fix or refactor: no production code with
 - `changelog.yml`: a PR that changes `lib/`, `install.yaml` or `assets/stubs/` must also change `CHANGELOG.md`; Dependabot, `release:` PRs and the `skip-changelog` label are exempt
 - `docs-link-check.yml`: every PR runs `python3 tool/check-docs.py` and an offline lychee pass; Mondays an external-link pass
 - `publish.yml`: tag on master → version stamps (tag, pubspec, skill) → analyze, format, test, dry-run, pana 160/160, changelog section → OIDC publish → GitHub Release → registry sync (`dispatch-to-registry.yml`, needs the `REGISTRY_BOT_*` secrets)
-- `dependabot-auto-merge.yml`: arms auto-merge for the `minor-and-patch` Dependabot group only
+- `dependabot-auto-merge.yml`: arms auto-merge for the `minor-and-patch` Dependabot group only; a PR that edits a workflow (every Actions bump) waits for review
