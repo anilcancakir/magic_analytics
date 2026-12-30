@@ -31,7 +31,7 @@ Nothing is sent until you set the keys. Unless `ANALYTICS_ENABLED` is `true`, `1
 |:------------|:------|
 | Dart | `>=3.13.0` |
 | Flutter | `>=3.47.0` |
-| Magic | `^1.0.0`, installed and bootstrapped (`lib/config/app.dart` exists) |
+| Magic | `>=1.0.0 <3.0.0`, installed and bootstrapped (`lib/config/app.dart` exists) |
 | Firebase | `firebase_core` and `firebase_analytics`, pulled in by the package; used on iOS and Android only |
 | Web | A web server that can proxy one path to `GTM-XXXXXXX.fps.goog` |
 
