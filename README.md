@@ -32,7 +32,7 @@
 | Import | `package:magic_analytics/magic_analytics.dart` |
 | Entry points | `Analytics` (facade), `AnalyticsServiceProvider`, `AnalyticsDriver`, `UrlScrubber`, `Analytics.fake()` |
 | Platforms | Web through GTM, iOS and Android through Firebase; Firebase is never initialised on web |
-| Requires | Dart >=3.13, Flutter >=3.47, `magic` ^1.0.0 |
+| Requires | Dart >=3.13, Flutter >=3.47, `magic` >=1.0.0 <3.0.0 |
 | Dependencies | `magic`, `firebase_core` ^5.2.0, `firebase_analytics` ^13.1.0, `web`; dowel runs the installer |
 | License | MIT |
 
