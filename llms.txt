@@ -2,7 +2,7 @@
 
 > GA4 analytics for Magic Framework apps: one `Analytics` facade over Google Tag Manager on web (served from a first-party gateway path), Firebase on iOS and Android, and a null driver when nothing is configured. Emails and tokens are scrubbed, ads consent is always denied, and without IDs it does nothing.
 
-**Stack**: Flutter >=3.47.0 · Dart >=3.13.0 · `magic` ^1.0.0 · `firebase_core` ^5.2.0 and `firebase_analytics` ^13.1.0 (mobile only) · `web` ^1.1.2 (GTM driver) · `dowel` ^1.0.0 (runs the installer). No state management library, no mocking library.
+**Stack**: Flutter >=3.47.0 · Dart >=3.13.0 · `magic` >=1.0.0 <3.0.0 · `firebase_core` ^5.2.0 and `firebase_analytics` ^13.1.0 (mobile only) · `web` ^1.1.2 (GTM driver) · `dowel` ^1.0.0 (runs the installer). No state management library, no mocking library.
 
 **Setup**:
 
